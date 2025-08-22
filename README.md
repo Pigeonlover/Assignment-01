@@ -9,7 +9,7 @@
   4) All my images are correctly implemented and their source paths are working.
   5) Because the images I used for the main sections of the body of my site were from the internet, they all came in different sizes. I had to make sure they all had the same width for consistency, so I had to use ```object-fit: cover``` in the CSS, so the images all fit their container (and would stretch to do so, if necessary).
   6) For the nav links and buttons I added a hover effect so the site feels more responsive to user action. For the nav links I also added a shadow effect to make it more interesting, and for the hover effect I added ```transition: 0.5s``` so that the change to a different colour on hover wouldn't be as abrupt.
-  7) I added a 'Back to top' button which is always fixed at the bottom-right corner of the screen. At first, when I searched how to do it, most results said it needed JS to wor. However, I eventually found a way by using only HTML, which simply makes use of ```<a>``` tags.
+  7) I added a 'Back to top' button which is always fixed at the bottom-right corner of the screen. At first, when I searched how to do it, most results said it needed JS to work. However, I eventually found a way by using only HTML, which simply makes use of ```<a>``` tags.
 
 ---
 
